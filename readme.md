@@ -30,14 +30,3 @@
 | **AZQ BOT** | サーバー管理・認証・ロールオークション・音楽再生などを備えた多機能Discord BOT | [GitHub](https://github.com/Azuk1-azq/AZQ-BOT) / [Web](https://azuk1.com) |
 | **AzqTracker** | Robloxのプレイ状況をDiscord Rich Presenceに軽量連携するツール（Joinボタン対応） | [Web](https://azuk1.com) |
 | **YMM4 Plugins** | ゆっくりMovieMaker4の作業を効率化するカスタムプラグイン・連携ツール群 | [GitHub](https://github.com/Azuk1-azq) |
-
----
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="github-readme-stats.vercel.app/api?username=Azuk1-azq&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />]
-  <img src="github-readme-stats.vercel.app/api/top-langs/?username=Azuk1-azq&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />]
-</div>
