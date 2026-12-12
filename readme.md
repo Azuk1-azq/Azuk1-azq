@@ -27,6 +27,6 @@
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| **AZQ BOT** | サーバー管理・認証・ロールオークション・音楽再生などを備えた多機能Discord BOT | [GitHub](https://github.com/Azuk1-azq/AZQ-BOT) / [Web](https://azuk1.com) |
-| **AzqTracker** | Robloxのプレイ状況をDiscord Rich Presenceに軽量連携するツール（Joinボタン対応） | [Web](https://azuk1.com) |
+| **AZQ BOT** | サーバー管理・認証・ロールオークション・音楽再生などを備えた多機能Discord BOT | [GitHub](https://github.com/Azuk1-azq/AZQ-BOT) / [Web](https://sys.azuk1.com) |
+| **AzqTracker** | Robloxのプレイ状況をDiscord Rich Presenceに軽量連携するツール（Joinボタン対応） | [Web](https://rob.azuk1.com) |
 | **MouseMotionEffect** | ゆっくりMovieMaker4の作業を効率化するカスタムプラグイン・連携ツール群 | [GitHub](https://github.com/Azuk1-azq/MouseMotionEffect-Plugin) |
