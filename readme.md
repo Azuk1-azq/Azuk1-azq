@@ -4,13 +4,14 @@
 
 **Discord BOT・自動化ツール・YMM4プラグインなどを開発している個人開発者**
 
-[![Website](https://shields.io)](https://azuk1.com)
-[![GitHub](https://shields.io)](https://github.com/Azuk1-azq)
+[![Website](https://img.shields.io/badge/Portfolio-azuk1.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white
+)](https://azuk1.com)
+[![GitHub](img.shields.io/badge/GitHub-Azuk1--azq-181717?style=for-the-badge&logo=github&logoColor=white
+)](https://github.com/Azuk1-azq)
 
 <br>
 
-### Magic Number
-![Visitor Count]([https://getloli.com](https://count.getloli.com/@Azuk1?theme=asoul&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto))
+### Magic Number(https://count.getloli.com/@Azuk1?theme=asoul&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
 
 </div>
 
@@ -38,6 +39,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="hgithub-readme-stats.vercel.app" height="165" alt="GitHub Stats" />
-  <img src="github-readme-stats.vercel.app" height="165" alt="Top Languages" />
+  <img src="hgithub-readme-stats.vercel.app" height="165" alt="GitHub Stats" />](https://github-readme-stats.vercel.app/api?username=Azuk1-azq&show_icons=true&theme=tokyonight&hide_border=true)
+  <img src="github-readme-stats.vercel.app" height="165" alt="Top Languages" />](https://github-readme-stats.vercel.app/api/top-langs/?username=Azuk1-azq&layout=compact&theme=tokyonight&hide_border=true)
 </div>
