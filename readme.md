@@ -6,8 +6,6 @@
 
 [![Website](https://img.shields.io/badge/Portfolio-azuk1.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white
 )](https://azuk1.com)
-[![GitHub](img.shields.io/badge/GitHub-Azuk1--azq-181717?style=for-the-badge&logo=github&logoColor=white
-)](https://github.com/Azuk1-azq)
 
 <br>
 
