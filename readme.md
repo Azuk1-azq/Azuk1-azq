@@ -10,6 +10,7 @@
 <br>
 
 ## 訪問者数
+-# (2026年12月12日から)
 ![Visitor Count](https://count.getloli.com/@Azuk1?theme=asoul&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
 
 </div>
