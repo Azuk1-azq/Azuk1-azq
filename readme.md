@@ -9,7 +9,7 @@
 
 <br>
 
-### Magic Number(https://count.getloli.com/@Azuk1?theme=asoul&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
+### Magic Number![Visitor Count](https://count.getloli.com/@Azuk1?theme=asoul&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
 
 </div>
 
@@ -37,6 +37,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="hgithub-readme-stats.vercel.app" height="165" alt="GitHub Stats" />](https://github-readme-stats.vercel.app/api?username=Azuk1-azq&show_icons=true&theme=tokyonight&hide_border=true)
-  <img src="github-readme-stats.vercel.app" height="165" alt="Top Languages" />](https://github-readme-stats.vercel.app/api/top-langs/?username=Azuk1-azq&layout=compact&theme=tokyonight&hide_border=true)
+  <img src="github-readme-stats.vercel.app/api?username=Azuk1-azq&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />]
+  <img src="github-readme-stats.vercel.app/api/top-langs/?username=Azuk1-azq&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />]
 </div>
